@@ -15,4 +15,5 @@ the analysis
 - PySpark and Hive are be used for the project.
 - Each data file can be loaded into a PySpark SQL DataFrame.
 
-## Datasets (tsv) available on the google drive folder
+## Datasets
+Three TSV files (loan details, action records and pending status) provided by the course. They are not included in this repository.
