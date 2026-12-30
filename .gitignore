@@ -1,0 +1,16 @@
+.venv/
+data/
+output/warehouse/
+notebooks/metastore_db/
+notebooks/derby.log
+.vscode/
+
+Submission/
+*.zip
+*.html
+.vscode/
+.venv/
+data/
+output/warehouse/
+notebooks/metastore_db/
+notebooks/derby.log
